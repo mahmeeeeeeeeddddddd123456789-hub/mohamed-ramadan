@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>resturant</title>
+  <link rel="stylesheet" href="res.css">
+</head>
+
+<body>
+  <section>
+    <header class="er">
+      <nav id="head">
+        <h1>my restaurant</h1>
+        <ul class="links">
+          <li><a class="active" href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="con">
+        <p>Welcome to</p>
+        <h1>Food <span>Lover</span></h1>
+        <h2>Delicious food, great atmosphere</h2>
+        <button class="btn" href="#menu">Explore Menu　›</button>
+      </div>
+    </header>
+
+    <div class="about">
+      <h2>About Us</h2>
+      <h4>Food Lover is a modern restaurant that offers delicious meals made with fresh ingredients and love.</h4>
+      <a class="dark-btn" href="#contact">Learn More</a>
+    </div>
+
+    <div class="menu">
+      <h2>Menu</h2>
+      <div class="preview-list">
+        <div><span>🍔</span> Beef Burger <b>$17.99</b></div>
+        <div><span>🍝</span> Chicken Pasta <b>$19.99</b></div>
+        <div><span>🍕</span> Margherita Pizza <b>$16.99</b></div>
+        <div><span>🥗</span> Caesar Salad <b>$12.99</b></div>
+        <div><span>🍤</span> Seafood Pasta <b>$20.99</b></div>
+        <div><span>🥤</span> Fresh Juice <b>$6.99</b></div>
+      </div>
+    </div>
+
+    <div class="contact">
+
+      <h2>Contact Us</h2>
+      <form id="form">
+        <div clas
+        s="form-row">
+          <input type="text" id="name" placeholder="Your Name">
+          <br>
+          <input type="email" id="email" placeholder="Your Email">
+          <br>
+          <input type="password" id="password" placeholder="enter you password">
+          <select id="subject">
+            <option value="">Select Subject</option>
+            <option>Reservation</option>
+            <option>Feedback</option>
+            <option>Other</option>
+          </select>
+          <br>
+          <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+          <br>
+          <button id="btn1" type="submit">Send Message</button>
+      </form>
+
+    </div>
+  </section>
+
+  <script src="res.js"></script>
+</body>
+
+</html>
